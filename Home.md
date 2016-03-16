@@ -9,5 +9,5 @@
 * can be used on a **Raspberry PI 2 board ** running **Windows 10 IoT Core**,
 * example **FCL Fuzzy Control Language** application programs are included.
 
-A VB .net application provides a Windows Fuzzy Logic Development and Test Environment.
+A VB .net application provides a **Windows Fuzzy Logic Development and Test Environment**.
 
