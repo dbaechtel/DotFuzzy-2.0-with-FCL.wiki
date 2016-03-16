@@ -1,7 +1,7 @@
 **# Welcome to the DotFuzzy-2.0-with-FCL wiki!**
 
 **DotFuzzy-2.0-with-FCL:**
-* is intended to be fully compliant **ISO/IEC 1131-7** implementation,
+* is intended to be a fully compliant **ISO/IEC 1131-7** implementation,
 * imports **ISO/IEC 1131-7** compliant Fuzzy Logic programs,
 * includes a Parser for **ISO/IEC 1131-7** compliant programs,
 * can Save and Load FCL programs to/from XML formatted data files,
